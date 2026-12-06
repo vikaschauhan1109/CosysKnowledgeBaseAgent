@@ -45,3 +45,10 @@ class DocumentStepsResponse(BaseModel):
     limit: int
     has_more: bool
     steps: list[ExecutionStep]
+
+class DocumentListResponse(BaseModel):
+    total: int
+    offset: int
+    limit: int
+    has_more: bool
+    documents: list[DocumentSummary]
