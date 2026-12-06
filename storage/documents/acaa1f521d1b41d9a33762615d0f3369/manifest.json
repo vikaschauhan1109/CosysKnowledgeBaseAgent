@@ -1,0 +1,3951 @@
+{
+  "document_id": "acaa1f52-1d1b-41d9-a337-62615d0f3369",
+  "source_filename": "sample_report.html",
+  "status": "extracted",
+  "step_count": 227,
+  "screenshot_count": 67,
+  "format_warning_count": 67,
+  "steps": [
+    {
+      "step_number": 1,
+      "table_number": 1,
+      "source_row_number": 2,
+      "timestamp": "8:32:55 AM",
+      "status_text": "info_outline",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "Starting CR0023_CargoHandlingFromDongguan test flow",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 2,
+      "table_number": 1,
+      "source_row_number": 3,
+      "timestamp": "8:32:56 AM",
+      "status_text": "info_outline",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "Generated Flight Number:HX4382",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 3,
+      "table_number": 1,
+      "source_row_number": 4,
+      "timestamp": "8:32:56 AM",
+      "status_text": "info_outline",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "Test data generated: flightNumber=HX4382, flightDate=04DEC2026",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 4,
+      "table_number": 1,
+      "source_row_number": 5,
+      "timestamp": "8:32:56 AM",
+      "status_text": "info_outline",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "Resolved file paths for BULK/MIX/PPK pre-declaration files",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 5,
+      "table_number": 1,
+      "source_row_number": 6,
+      "timestamp": "8:32:57 AM",
+      "status_text": "info_outline",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "Generated Shipment Number:85129540954",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 6,
+      "table_number": 1,
+      "source_row_number": 7,
+      "timestamp": "8:32:57 AM",
+      "status_text": "info_outline",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "BULK ADD: Writing common + bulk section details into excel",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 7,
+      "table_number": 1,
+      "source_row_number": 8,
+      "timestamp": "8:33:02 AM",
+      "status_text": "info_outline",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "Uploading excel and validating mRCL Summary. Type=Bulk Cargo, Shipment=85129540954",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 8,
+      "table_number": 1,
+      "source_row_number": 9,
+      "timestamp": "8:33:02 AM",
+      "status_text": "info_outline",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "Navigating to Upload Excels Dongguan and uploading file: D:\\AAT_Automation\\testData\\PreDeclarationFile.xlsx",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 9,
+      "table_number": 1,
+      "source_row_number": 10,
+      "timestamp": "8:33:07 AM",
+      "status_text": "info_outline",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "Uploading Excel with the below details: \nExcel File Path: D:\\AAT_Automation\\testData\\PreDeclarationFile.xlsx",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 10,
+      "table_number": 1,
+      "source_row_number": 11,
+      "timestamp": "8:33:39 AM",
+      "status_text": "check_circle",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "Excel uploaded successfully",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 11,
+      "table_number": 1,
+      "source_row_number": 12,
+      "timestamp": "8:33:39 AM",
+      "status_text": "check_circle",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "Excel uploaded successfully: D:\\AAT_Automation\\testData\\PreDeclarationFile.xlsx",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 12,
+      "table_number": 1,
+      "source_row_number": 13,
+      "timestamp": "8:33:39 AM",
+      "status_text": "check_circle",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "UploadExcelsDongguan",
+      "screenshots": [
+        "screenshots/step_0012_01.png"
+      ],
+      "screenshot_format_warnings": [
+        {
+          "screenshot": "screenshots/step_0012_01.png",
+          "declared_header": "data:image/gif;base64",
+          "detected_header": "data:image/png;base64"
+        }
+      ]
+    },
+    {
+      "step_number": 13,
+      "table_number": 1,
+      "source_row_number": 14,
+      "timestamp": "8:34:02 AM",
+      "status_text": "check_circle",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "mRCL Summary validated for Shipment: 85129540954",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 14,
+      "table_number": 1,
+      "source_row_number": 15,
+      "timestamp": "8:34:02 AM",
+      "status_text": "check_circle",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "mRCLSummary",
+      "screenshots": [
+        "screenshots/step_0014_01.png"
+      ],
+      "screenshot_format_warnings": [
+        {
+          "screenshot": "screenshots/step_0014_01.png",
+          "declared_header": "data:image/gif;base64",
+          "detected_header": "data:image/png;base64"
+        }
+      ]
+    },
+    {
+      "step_number": 15,
+      "table_number": 1,
+      "source_row_number": 16,
+      "timestamp": "8:34:02 AM",
+      "status_text": "check_circle",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "BULK ADD validated successfully for MAWB: 85129540954",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 16,
+      "table_number": 1,
+      "source_row_number": 17,
+      "timestamp": "8:34:02 AM",
+      "status_text": "info_outline",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "BULK UPDATE: Updating destination to MEL",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 17,
+      "table_number": 1,
+      "source_row_number": 18,
+      "timestamp": "8:34:02 AM",
+      "status_text": "info_outline",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "Uploading excel and validating mRCL Summary. Type=Bulk Cargo, Shipment=85129540954",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 18,
+      "table_number": 1,
+      "source_row_number": 19,
+      "timestamp": "8:34:02 AM",
+      "status_text": "info_outline",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "Navigating to Upload Excels Dongguan and uploading file: D:\\AAT_Automation\\testData\\PreDeclarationFile.xlsx",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 19,
+      "table_number": 1,
+      "source_row_number": 20,
+      "timestamp": "8:34:07 AM",
+      "status_text": "info_outline",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "Uploading Excel with the below details: \nExcel File Path: D:\\AAT_Automation\\testData\\PreDeclarationFile.xlsx",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 20,
+      "table_number": 1,
+      "source_row_number": 21,
+      "timestamp": "8:34:38 AM",
+      "status_text": "check_circle",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "Excel uploaded successfully",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 21,
+      "table_number": 1,
+      "source_row_number": 22,
+      "timestamp": "8:34:38 AM",
+      "status_text": "check_circle",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "Excel uploaded successfully: D:\\AAT_Automation\\testData\\PreDeclarationFile.xlsx",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 22,
+      "table_number": 1,
+      "source_row_number": 23,
+      "timestamp": "8:34:38 AM",
+      "status_text": "check_circle",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "UploadExcelsDongguan",
+      "screenshots": [
+        "screenshots/step_0022_01.png"
+      ],
+      "screenshot_format_warnings": [
+        {
+          "screenshot": "screenshots/step_0022_01.png",
+          "declared_header": "data:image/gif;base64",
+          "detected_header": "data:image/png;base64"
+        }
+      ]
+    },
+    {
+      "step_number": 23,
+      "table_number": 1,
+      "source_row_number": 24,
+      "timestamp": "8:34:59 AM",
+      "status_text": "check_circle",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "mRCL Summary validated for Shipment: 85129540954",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 24,
+      "table_number": 1,
+      "source_row_number": 25,
+      "timestamp": "8:34:59 AM",
+      "status_text": "check_circle",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "mRCLSummary",
+      "screenshots": [
+        "screenshots/step_0024_01.png"
+      ],
+      "screenshot_format_warnings": [
+        {
+          "screenshot": "screenshots/step_0024_01.png",
+          "declared_header": "data:image/gif;base64",
+          "detected_header": "data:image/png;base64"
+        }
+      ]
+    },
+    {
+      "step_number": 25,
+      "table_number": 1,
+      "source_row_number": 26,
+      "timestamp": "8:34:59 AM",
+      "status_text": "check_circle",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "BULK UPDATE validated successfully for MAWB: 85129540954",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 26,
+      "table_number": 1,
+      "source_row_number": 27,
+      "timestamp": "8:34:59 AM",
+      "status_text": "info_outline",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "BULK DELETE: Marking action as D and validating no records found",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 27,
+      "table_number": 1,
+      "source_row_number": 28,
+      "timestamp": "8:34:59 AM",
+      "status_text": "info_outline",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "Navigating to Upload Excels Dongguan and uploading file: D:\\AAT_Automation\\testData\\PreDeclarationFile.xlsx",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 28,
+      "table_number": 1,
+      "source_row_number": 29,
+      "timestamp": "8:35:04 AM",
+      "status_text": "info_outline",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "Uploading Excel with the below details: \nExcel File Path: D:\\AAT_Automation\\testData\\PreDeclarationFile.xlsx",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 29,
+      "table_number": 1,
+      "source_row_number": 30,
+      "timestamp": "8:35:34 AM",
+      "status_text": "check_circle",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "Excel uploaded successfully",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 30,
+      "table_number": 1,
+      "source_row_number": 31,
+      "timestamp": "8:35:34 AM",
+      "status_text": "check_circle",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "Excel uploaded successfully: D:\\AAT_Automation\\testData\\PreDeclarationFile.xlsx",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 31,
+      "table_number": 1,
+      "source_row_number": 32,
+      "timestamp": "8:35:34 AM",
+      "status_text": "check_circle",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "UploadExcelsDongguan",
+      "screenshots": [
+        "screenshots/step_0031_01.png"
+      ],
+      "screenshot_format_warnings": [
+        {
+          "screenshot": "screenshots/step_0031_01.png",
+          "declared_header": "data:image/gif;base64",
+          "detected_header": "data:image/png;base64"
+        }
+      ]
+    },
+    {
+      "step_number": 32,
+      "table_number": 1,
+      "source_row_number": 33,
+      "timestamp": "8:35:58 AM",
+      "status_text": "check_circle",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "mRCLSummary",
+      "screenshots": [
+        "screenshots/step_0032_01.png"
+      ],
+      "screenshot_format_warnings": [
+        {
+          "screenshot": "screenshots/step_0032_01.png",
+          "declared_header": "data:image/gif;base64",
+          "detected_header": "data:image/png;base64"
+        }
+      ]
+    },
+    {
+      "step_number": 33,
+      "table_number": 1,
+      "source_row_number": 34,
+      "timestamp": "8:35:58 AM",
+      "status_text": "check_circle",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "BULK DELETE validated successfully for MAWB: 85129540954",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 34,
+      "table_number": 1,
+      "source_row_number": 35,
+      "timestamp": "8:35:58 AM",
+      "status_text": "info_outline",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "Generated Shipment Number:85168984112",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 35,
+      "table_number": 1,
+      "source_row_number": 36,
+      "timestamp": "8:35:58 AM",
+      "status_text": "info_outline",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "Generated Uld Number:PMC14112HX",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 36,
+      "table_number": 1,
+      "source_row_number": 37,
+      "timestamp": "8:35:58 AM",
+      "status_text": "info_outline",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "Starting MIX PPK pre-declaration data setup for ULD: PMC14112HX",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 37,
+      "table_number": 1,
+      "source_row_number": 38,
+      "timestamp": "8:35:58 AM",
+      "status_text": "info_outline",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "Capturing outbound ULD: PMC14112HX",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 38,
+      "table_number": 1,
+      "source_row_number": 39,
+      "timestamp": "8:37:01 AM",
+      "status_text": "check_circle",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "ViewScreenShort",
+      "screenshots": [
+        "screenshots/step_0038_01.png"
+      ],
+      "screenshot_format_warnings": [
+        {
+          "screenshot": "screenshots/step_0038_01.png",
+          "declared_header": "data:image/gif;base64",
+          "detected_header": "data:image/png;base64"
+        }
+      ]
+    },
+    {
+      "step_number": 39,
+      "table_number": 1,
+      "source_row_number": 40,
+      "timestamp": "8:37:01 AM",
+      "status_text": "check_circle",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "Outbound ULD captured successfully: PMC14112HX",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 40,
+      "table_number": 1,
+      "source_row_number": 41,
+      "timestamp": "8:37:01 AM",
+      "status_text": "check_circle",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "CaptureUld",
+      "screenshots": [
+        "screenshots/step_0040_01.png"
+      ],
+      "screenshot_format_warnings": [
+        {
+          "screenshot": "screenshots/step_0040_01.png",
+          "declared_header": "data:image/gif;base64",
+          "detected_header": "data:image/png;base64"
+        }
+      ]
+    },
+    {
+      "step_number": 41,
+      "table_number": 1,
+      "source_row_number": 42,
+      "timestamp": "8:37:01 AM",
+      "status_text": "info_outline",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "MIX ADD: Writing common, pre-pack and MAWB details",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 42,
+      "table_number": 1,
+      "source_row_number": 43,
+      "timestamp": "8:37:05 AM",
+      "status_text": "info_outline",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "Navigating to Upload Excels Dongguan and uploading file: D:\\AAT_Automation\\testData\\PreDeclarationMixPPKFile.xlsx",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 43,
+      "table_number": 1,
+      "source_row_number": 44,
+      "timestamp": "8:37:11 AM",
+      "status_text": "info_outline",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "Uploading Excel with the below details: \nExcel File Path: D:\\AAT_Automation\\testData\\PreDeclarationMixPPKFile.xlsx",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 44,
+      "table_number": 1,
+      "source_row_number": 45,
+      "timestamp": "8:37:42 AM",
+      "status_text": "check_circle",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "Excel uploaded successfully",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 45,
+      "table_number": 1,
+      "source_row_number": 46,
+      "timestamp": "8:37:42 AM",
+      "status_text": "check_circle",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "Excel uploaded successfully: D:\\AAT_Automation\\testData\\PreDeclarationMixPPKFile.xlsx",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 46,
+      "table_number": 1,
+      "source_row_number": 47,
+      "timestamp": "8:37:42 AM",
+      "status_text": "check_circle",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "UploadExcelsDongguan",
+      "screenshots": [
+        "screenshots/step_0046_01.png"
+      ],
+      "screenshot_format_warnings": [
+        {
+          "screenshot": "screenshots/step_0046_01.png",
+          "declared_header": "data:image/gif;base64",
+          "detected_header": "data:image/png;base64"
+        }
+      ]
+    },
+    {
+      "step_number": 47,
+      "table_number": 1,
+      "source_row_number": 48,
+      "timestamp": "8:38:02 AM",
+      "status_text": "check_circle",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "mRCLSummary",
+      "screenshots": [
+        "screenshots/step_0047_01.png"
+      ],
+      "screenshot_format_warnings": [
+        {
+          "screenshot": "screenshots/step_0047_01.png",
+          "declared_header": "data:image/gif;base64",
+          "detected_header": "data:image/png;base64"
+        }
+      ]
+    },
+    {
+      "step_number": 48,
+      "table_number": 1,
+      "source_row_number": 49,
+      "timestamp": "8:38:02 AM",
+      "status_text": "check_circle",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "MIX ADD validated successfully for MAWB: 85168984112",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 49,
+      "table_number": 1,
+      "source_row_number": 50,
+      "timestamp": "8:38:02 AM",
+      "status_text": "info_outline",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "MIX UPDATE: Updating seal number",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 50,
+      "table_number": 1,
+      "source_row_number": 51,
+      "timestamp": "8:38:02 AM",
+      "status_text": "info_outline",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "Navigating to Upload Excels Dongguan and uploading file: D:\\AAT_Automation\\testData\\PreDeclarationMixPPKFile.xlsx",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 51,
+      "table_number": 1,
+      "source_row_number": 52,
+      "timestamp": "8:38:07 AM",
+      "status_text": "info_outline",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "Uploading Excel with the below details: \nExcel File Path: D:\\AAT_Automation\\testData\\PreDeclarationMixPPKFile.xlsx",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 52,
+      "table_number": 1,
+      "source_row_number": 53,
+      "timestamp": "8:38:37 AM",
+      "status_text": "check_circle",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "Excel uploaded successfully",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 53,
+      "table_number": 1,
+      "source_row_number": 54,
+      "timestamp": "8:38:37 AM",
+      "status_text": "check_circle",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "Excel uploaded successfully: D:\\AAT_Automation\\testData\\PreDeclarationMixPPKFile.xlsx",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 54,
+      "table_number": 1,
+      "source_row_number": 55,
+      "timestamp": "8:38:37 AM",
+      "status_text": "check_circle",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "UploadExcelsDongguan",
+      "screenshots": [
+        "screenshots/step_0054_01.png"
+      ],
+      "screenshot_format_warnings": [
+        {
+          "screenshot": "screenshots/step_0054_01.png",
+          "declared_header": "data:image/gif;base64",
+          "detected_header": "data:image/png;base64"
+        }
+      ]
+    },
+    {
+      "step_number": 55,
+      "table_number": 1,
+      "source_row_number": 56,
+      "timestamp": "8:38:57 AM",
+      "status_text": "check_circle",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "mRCLSummary",
+      "screenshots": [
+        "screenshots/step_0055_01.png"
+      ],
+      "screenshot_format_warnings": [
+        {
+          "screenshot": "screenshots/step_0055_01.png",
+          "declared_header": "data:image/gif;base64",
+          "detected_header": "data:image/png;base64"
+        }
+      ]
+    },
+    {
+      "step_number": 56,
+      "table_number": 1,
+      "source_row_number": 57,
+      "timestamp": "8:38:57 AM",
+      "status_text": "check_circle",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "MIX UPDATE validated successfully for MAWB: 85168984112",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 57,
+      "table_number": 1,
+      "source_row_number": 58,
+      "timestamp": "8:38:57 AM",
+      "status_text": "info_outline",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "MIX DELETE: Marking action as D and validating no records found",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 58,
+      "table_number": 1,
+      "source_row_number": 59,
+      "timestamp": "8:38:58 AM",
+      "status_text": "info_outline",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "Navigating to Upload Excels Dongguan and uploading file: D:\\AAT_Automation\\testData\\PreDeclarationMixPPKFile.xlsx",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 59,
+      "table_number": 1,
+      "source_row_number": 60,
+      "timestamp": "8:39:02 AM",
+      "status_text": "info_outline",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "Uploading Excel with the below details: \nExcel File Path: D:\\AAT_Automation\\testData\\PreDeclarationMixPPKFile.xlsx",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 60,
+      "table_number": 1,
+      "source_row_number": 61,
+      "timestamp": "8:39:33 AM",
+      "status_text": "check_circle",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "Excel uploaded successfully",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 61,
+      "table_number": 1,
+      "source_row_number": 62,
+      "timestamp": "8:39:33 AM",
+      "status_text": "check_circle",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "Excel uploaded successfully: D:\\AAT_Automation\\testData\\PreDeclarationMixPPKFile.xlsx",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 62,
+      "table_number": 1,
+      "source_row_number": 63,
+      "timestamp": "8:39:33 AM",
+      "status_text": "check_circle",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "UploadExcelsDongguan",
+      "screenshots": [
+        "screenshots/step_0062_01.png"
+      ],
+      "screenshot_format_warnings": [
+        {
+          "screenshot": "screenshots/step_0062_01.png",
+          "declared_header": "data:image/gif;base64",
+          "detected_header": "data:image/png;base64"
+        }
+      ]
+    },
+    {
+      "step_number": 63,
+      "table_number": 1,
+      "source_row_number": 64,
+      "timestamp": "8:39:56 AM",
+      "status_text": "check_circle",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "mRCLSummary",
+      "screenshots": [
+        "screenshots/step_0063_01.png"
+      ],
+      "screenshot_format_warnings": [
+        {
+          "screenshot": "screenshots/step_0063_01.png",
+          "declared_header": "data:image/gif;base64",
+          "detected_header": "data:image/png;base64"
+        }
+      ]
+    },
+    {
+      "step_number": 64,
+      "table_number": 1,
+      "source_row_number": 65,
+      "timestamp": "8:39:56 AM",
+      "status_text": "check_circle",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "MIX DELETE validated successfully for ULD: PMC14112HX",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 65,
+      "table_number": 1,
+      "source_row_number": 66,
+      "timestamp": "8:39:56 AM",
+      "status_text": "info_outline",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "Generated Shipment Number:85123493481",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 66,
+      "table_number": 1,
+      "source_row_number": 67,
+      "timestamp": "8:39:57 AM",
+      "status_text": "info_outline",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "Generated Uld Number:PMC10145HX",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 67,
+      "table_number": 1,
+      "source_row_number": 68,
+      "timestamp": "8:39:57 AM",
+      "status_text": "info_outline",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "Starting PPK pre-declaration data setup for ULD: PMC10145HX",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 68,
+      "table_number": 1,
+      "source_row_number": 69,
+      "timestamp": "8:39:57 AM",
+      "status_text": "info_outline",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "Capturing outbound ULD: PMC10145HX",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 69,
+      "table_number": 1,
+      "source_row_number": 70,
+      "timestamp": "8:41:00 AM",
+      "status_text": "check_circle",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "ViewScreenShort",
+      "screenshots": [
+        "screenshots/step_0069_01.png"
+      ],
+      "screenshot_format_warnings": [
+        {
+          "screenshot": "screenshots/step_0069_01.png",
+          "declared_header": "data:image/gif;base64",
+          "detected_header": "data:image/png;base64"
+        }
+      ]
+    },
+    {
+      "step_number": 70,
+      "table_number": 1,
+      "source_row_number": 71,
+      "timestamp": "8:41:00 AM",
+      "status_text": "check_circle",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "Outbound ULD captured successfully: PMC10145HX",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 71,
+      "table_number": 1,
+      "source_row_number": 72,
+      "timestamp": "8:41:00 AM",
+      "status_text": "check_circle",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "CaptureUld",
+      "screenshots": [
+        "screenshots/step_0071_01.png"
+      ],
+      "screenshot_format_warnings": [
+        {
+          "screenshot": "screenshots/step_0071_01.png",
+          "declared_header": "data:image/gif;base64",
+          "detected_header": "data:image/png;base64"
+        }
+      ]
+    },
+    {
+      "step_number": 72,
+      "table_number": 1,
+      "source_row_number": 73,
+      "timestamp": "8:41:00 AM",
+      "status_text": "info_outline",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "PPK ADD: Writing common + prepack details",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 73,
+      "table_number": 1,
+      "source_row_number": 74,
+      "timestamp": "8:41:03 AM",
+      "status_text": "info_outline",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "Navigating to Upload Excels Dongguan and uploading file: D:\\AAT_Automation\\testData\\PreDeclarationPPKFile.xlsx",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 74,
+      "table_number": 1,
+      "source_row_number": 75,
+      "timestamp": "8:41:09 AM",
+      "status_text": "info_outline",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "Uploading Excel with the below details: \nExcel File Path: D:\\AAT_Automation\\testData\\PreDeclarationPPKFile.xlsx",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 75,
+      "table_number": 1,
+      "source_row_number": 76,
+      "timestamp": "8:41:40 AM",
+      "status_text": "check_circle",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "Excel uploaded successfully",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 76,
+      "table_number": 1,
+      "source_row_number": 77,
+      "timestamp": "8:41:40 AM",
+      "status_text": "check_circle",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "Excel uploaded successfully: D:\\AAT_Automation\\testData\\PreDeclarationPPKFile.xlsx",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 77,
+      "table_number": 1,
+      "source_row_number": 78,
+      "timestamp": "8:41:40 AM",
+      "status_text": "check_circle",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "UploadExcelsDongguan",
+      "screenshots": [
+        "screenshots/step_0077_01.png"
+      ],
+      "screenshot_format_warnings": [
+        {
+          "screenshot": "screenshots/step_0077_01.png",
+          "declared_header": "data:image/gif;base64",
+          "detected_header": "data:image/png;base64"
+        }
+      ]
+    },
+    {
+      "step_number": 78,
+      "table_number": 1,
+      "source_row_number": 79,
+      "timestamp": "8:42:00 AM",
+      "status_text": "check_circle",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "mRCLSummary",
+      "screenshots": [
+        "screenshots/step_0078_01.png"
+      ],
+      "screenshot_format_warnings": [
+        {
+          "screenshot": "screenshots/step_0078_01.png",
+          "declared_header": "data:image/gif;base64",
+          "detected_header": "data:image/png;base64"
+        }
+      ]
+    },
+    {
+      "step_number": 79,
+      "table_number": 1,
+      "source_row_number": 80,
+      "timestamp": "8:42:00 AM",
+      "status_text": "check_circle",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "PPK ADD validated successfully for MAWB: 85123493481",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 80,
+      "table_number": 1,
+      "source_row_number": 81,
+      "timestamp": "8:42:00 AM",
+      "status_text": "info_outline",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "PPK UPDATE: Updating ULD net weight",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 81,
+      "table_number": 1,
+      "source_row_number": 82,
+      "timestamp": "8:42:01 AM",
+      "status_text": "info_outline",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "Navigating to Upload Excels Dongguan and uploading file: D:\\AAT_Automation\\testData\\PreDeclarationPPKFile.xlsx",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 82,
+      "table_number": 1,
+      "source_row_number": 83,
+      "timestamp": "8:42:05 AM",
+      "status_text": "info_outline",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "Uploading Excel with the below details: \nExcel File Path: D:\\AAT_Automation\\testData\\PreDeclarationPPKFile.xlsx",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 83,
+      "table_number": 1,
+      "source_row_number": 84,
+      "timestamp": "8:42:36 AM",
+      "status_text": "check_circle",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "Excel uploaded successfully",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 84,
+      "table_number": 1,
+      "source_row_number": 85,
+      "timestamp": "8:42:36 AM",
+      "status_text": "check_circle",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "Excel uploaded successfully: D:\\AAT_Automation\\testData\\PreDeclarationPPKFile.xlsx",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 85,
+      "table_number": 1,
+      "source_row_number": 86,
+      "timestamp": "8:42:36 AM",
+      "status_text": "check_circle",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "UploadExcelsDongguan",
+      "screenshots": [
+        "screenshots/step_0085_01.png"
+      ],
+      "screenshot_format_warnings": [
+        {
+          "screenshot": "screenshots/step_0085_01.png",
+          "declared_header": "data:image/gif;base64",
+          "detected_header": "data:image/png;base64"
+        }
+      ]
+    },
+    {
+      "step_number": 86,
+      "table_number": 1,
+      "source_row_number": 87,
+      "timestamp": "8:42:57 AM",
+      "status_text": "check_circle",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "mRCLSummary",
+      "screenshots": [
+        "screenshots/step_0086_01.png"
+      ],
+      "screenshot_format_warnings": [
+        {
+          "screenshot": "screenshots/step_0086_01.png",
+          "declared_header": "data:image/gif;base64",
+          "detected_header": "data:image/png;base64"
+        }
+      ]
+    },
+    {
+      "step_number": 87,
+      "table_number": 1,
+      "source_row_number": 88,
+      "timestamp": "8:42:57 AM",
+      "status_text": "check_circle",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "PPK UPDATE validated successfully for MAWB: 85123493481",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 88,
+      "table_number": 1,
+      "source_row_number": 89,
+      "timestamp": "8:42:57 AM",
+      "status_text": "info_outline",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "PPK DELETE: Marking action as D and validating no records found",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 89,
+      "table_number": 1,
+      "source_row_number": 90,
+      "timestamp": "8:42:57 AM",
+      "status_text": "info_outline",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "Navigating to Upload Excels Dongguan and uploading file: D:\\AAT_Automation\\testData\\PreDeclarationPPKFile.xlsx",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 90,
+      "table_number": 1,
+      "source_row_number": 91,
+      "timestamp": "8:43:01 AM",
+      "status_text": "info_outline",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "Uploading Excel with the below details: \nExcel File Path: D:\\AAT_Automation\\testData\\PreDeclarationPPKFile.xlsx",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 91,
+      "table_number": 1,
+      "source_row_number": 92,
+      "timestamp": "8:43:32 AM",
+      "status_text": "check_circle",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "Excel uploaded successfully",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 92,
+      "table_number": 1,
+      "source_row_number": 93,
+      "timestamp": "8:43:32 AM",
+      "status_text": "check_circle",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "Excel uploaded successfully: D:\\AAT_Automation\\testData\\PreDeclarationPPKFile.xlsx",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 93,
+      "table_number": 1,
+      "source_row_number": 94,
+      "timestamp": "8:43:32 AM",
+      "status_text": "check_circle",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "UploadExcelsDongguan",
+      "screenshots": [
+        "screenshots/step_0093_01.png"
+      ],
+      "screenshot_format_warnings": [
+        {
+          "screenshot": "screenshots/step_0093_01.png",
+          "declared_header": "data:image/gif;base64",
+          "detected_header": "data:image/png;base64"
+        }
+      ]
+    },
+    {
+      "step_number": 94,
+      "table_number": 1,
+      "source_row_number": 95,
+      "timestamp": "8:43:55 AM",
+      "status_text": "check_circle",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "mRCLSummary",
+      "screenshots": [
+        "screenshots/step_0094_01.png"
+      ],
+      "screenshot_format_warnings": [
+        {
+          "screenshot": "screenshots/step_0094_01.png",
+          "declared_header": "data:image/gif;base64",
+          "detected_header": "data:image/png;base64"
+        }
+      ]
+    },
+    {
+      "step_number": 95,
+      "table_number": 1,
+      "source_row_number": 96,
+      "timestamp": "8:43:55 AM",
+      "status_text": "check_circle",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "PPK DELETE validated successfully for MAWB: 85123493481",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 96,
+      "table_number": 1,
+      "source_row_number": 97,
+      "timestamp": "8:43:55 AM",
+      "status_text": "info_outline",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "Navigating to Outgoing Message Log Details and validating DGM sent",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 97,
+      "table_number": 1,
+      "source_row_number": 98,
+      "timestamp": "8:44:16 AM",
+      "status_text": "check_circle",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "OutgoingMessageLogDetails",
+      "screenshots": [
+        "screenshots/step_0097_01.png"
+      ],
+      "screenshot_format_warnings": [
+        {
+          "screenshot": "screenshots/step_0097_01.png",
+          "declared_header": "data:image/gif;base64",
+          "detected_header": "data:image/png;base64"
+        }
+      ]
+    },
+    {
+      "step_number": 98,
+      "table_number": 1,
+      "source_row_number": 99,
+      "timestamp": "8:44:16 AM",
+      "status_text": "check_circle",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "Outgoing message validation completed",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 99,
+      "table_number": 1,
+      "source_row_number": 100,
+      "timestamp": "8:44:16 AM",
+      "status_text": "info_outline",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "Navigating to Maintain Operative Flight",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 100,
+      "table_number": 1,
+      "source_row_number": 101,
+      "timestamp": "8:45:10 AM",
+      "status_text": "check_circle",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "ViewScreenShort",
+      "screenshots": [
+        "screenshots/step_0100_01.png"
+      ],
+      "screenshot_format_warnings": [
+        {
+          "screenshot": "screenshots/step_0100_01.png",
+          "declared_header": "data:image/gif;base64",
+          "detected_header": "data:image/png;base64"
+        }
+      ]
+    },
+    {
+      "step_number": 101,
+      "table_number": 1,
+      "source_row_number": 102,
+      "timestamp": "8:45:10 AM",
+      "status_text": "check_circle",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "MaintainOperativeFlight",
+      "screenshots": [
+        "screenshots/step_0101_01.png"
+      ],
+      "screenshot_format_warnings": [
+        {
+          "screenshot": "screenshots/step_0101_01.png",
+          "declared_header": "data:image/gif;base64",
+          "detected_header": "data:image/png;base64"
+        }
+      ]
+    },
+    {
+      "step_number": 102,
+      "table_number": 1,
+      "source_row_number": 103,
+      "timestamp": "8:45:10 AM",
+      "status_text": "check_circle",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "Maintain Operative Flight saved",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 103,
+      "table_number": 1,
+      "source_row_number": 104,
+      "timestamp": "8:45:10 AM",
+      "status_text": "info_outline",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "Recreating BULK pre-declaration for downstream UI scenarios",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 104,
+      "table_number": 1,
+      "source_row_number": 105,
+      "timestamp": "8:45:13 AM",
+      "status_text": "info_outline",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "Navigating to Upload Excels Dongguan and uploading file: D:\\AAT_Automation\\testData\\PreDeclarationFile.xlsx",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 105,
+      "table_number": 1,
+      "source_row_number": 106,
+      "timestamp": "8:45:18 AM",
+      "status_text": "info_outline",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "Uploading Excel with the below details: \nExcel File Path: D:\\AAT_Automation\\testData\\PreDeclarationFile.xlsx",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 106,
+      "table_number": 1,
+      "source_row_number": 107,
+      "timestamp": "8:45:48 AM",
+      "status_text": "check_circle",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "Excel uploaded successfully",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 107,
+      "table_number": 1,
+      "source_row_number": 108,
+      "timestamp": "8:45:48 AM",
+      "status_text": "check_circle",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "Excel uploaded successfully: D:\\AAT_Automation\\testData\\PreDeclarationFile.xlsx",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 108,
+      "table_number": 1,
+      "source_row_number": 109,
+      "timestamp": "8:45:48 AM",
+      "status_text": "check_circle",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "UploadExcelsDongguan",
+      "screenshots": [
+        "screenshots/step_0108_01.png"
+      ],
+      "screenshot_format_warnings": [
+        {
+          "screenshot": "screenshots/step_0108_01.png",
+          "declared_header": "data:image/gif;base64",
+          "detected_header": "data:image/png;base64"
+        }
+      ]
+    },
+    {
+      "step_number": 109,
+      "table_number": 1,
+      "source_row_number": 110,
+      "timestamp": "8:45:48 AM",
+      "status_text": "info_outline",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "Validating recreated BULK record in mRCL Summary",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 110,
+      "table_number": 1,
+      "source_row_number": 111,
+      "timestamp": "8:46:09 AM",
+      "status_text": "check_circle",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "mRCLSummary",
+      "screenshots": [
+        "screenshots/step_0110_01.png"
+      ],
+      "screenshot_format_warnings": [
+        {
+          "screenshot": "screenshots/step_0110_01.png",
+          "declared_header": "data:image/gif;base64",
+          "detected_header": "data:image/png;base64"
+        }
+      ]
+    },
+    {
+      "step_number": 111,
+      "table_number": 1,
+      "source_row_number": 112,
+      "timestamp": "8:46:09 AM",
+      "status_text": "info_outline",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "Completing Maintain RCL flow for MAWB: 85129540954",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 112,
+      "table_number": 1,
+      "source_row_number": 113,
+      "timestamp": "8:46:43 AM",
+      "status_text": "info_outline",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "Clicked on Yes confirmation",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 113,
+      "table_number": 1,
+      "source_row_number": 114,
+      "timestamp": "8:46:45 AM",
+      "status_text": "check_circle",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "ConfirmationAlert",
+      "screenshots": [
+        "screenshots/step_0113_01.png"
+      ],
+      "screenshot_format_warnings": [
+        {
+          "screenshot": "screenshots/step_0113_01.png",
+          "declared_header": "data:image/gif;base64",
+          "detected_header": "data:image/png;base64"
+        }
+      ]
+    },
+    {
+      "step_number": 114,
+      "table_number": 1,
+      "source_row_number": 115,
+      "timestamp": "8:46:55 AM",
+      "status_text": "info_outline",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "Clicked on Yes confirmation",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 115,
+      "table_number": 1,
+      "source_row_number": 116,
+      "timestamp": "8:46:55 AM",
+      "status_text": "check_circle",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "ConfirmationAlert",
+      "screenshots": [
+        "screenshots/step_0115_01.png"
+      ],
+      "screenshot_format_warnings": [
+        {
+          "screenshot": "screenshots/step_0115_01.png",
+          "declared_header": "data:image/gif;base64",
+          "detected_header": "data:image/png;base64"
+        }
+      ]
+    },
+    {
+      "step_number": 116,
+      "table_number": 1,
+      "source_row_number": 117,
+      "timestamp": "8:47:43 AM",
+      "status_text": "info_outline",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "Clicked on Yes confirmation",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 117,
+      "table_number": 1,
+      "source_row_number": 118,
+      "timestamp": "8:47:43 AM",
+      "status_text": "check_circle",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "ConfirmationAlert",
+      "screenshots": [
+        "screenshots/step_0117_01.png"
+      ],
+      "screenshot_format_warnings": [
+        {
+          "screenshot": "screenshots/step_0117_01.png",
+          "declared_header": "data:image/gif;base64",
+          "detected_header": "data:image/png;base64"
+        }
+      ]
+    },
+    {
+      "step_number": 118,
+      "table_number": 1,
+      "source_row_number": 119,
+      "timestamp": "8:48:30 AM",
+      "status_text": "info_outline",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "Clicked on Yes confirmation",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 119,
+      "table_number": 1,
+      "source_row_number": 120,
+      "timestamp": "8:48:30 AM",
+      "status_text": "check_circle",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "ConfirmationAlert",
+      "screenshots": [
+        "screenshots/step_0119_01.png"
+      ],
+      "screenshot_format_warnings": [
+        {
+          "screenshot": "screenshots/step_0119_01.png",
+          "declared_header": "data:image/gif;base64",
+          "detected_header": "data:image/png;base64"
+        }
+      ]
+    },
+    {
+      "step_number": 120,
+      "table_number": 1,
+      "source_row_number": 121,
+      "timestamp": "8:48:35 AM",
+      "status_text": "info_outline",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "Clicked on Yes confirmation",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 121,
+      "table_number": 1,
+      "source_row_number": 122,
+      "timestamp": "8:48:35 AM",
+      "status_text": "check_circle",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "ConfirmationAlert",
+      "screenshots": [
+        "screenshots/step_0121_01.png"
+      ],
+      "screenshot_format_warnings": [
+        {
+          "screenshot": "screenshots/step_0121_01.png",
+          "declared_header": "data:image/gif;base64",
+          "detected_header": "data:image/png;base64"
+        }
+      ]
+    },
+    {
+      "step_number": 122,
+      "table_number": 1,
+      "source_row_number": 123,
+      "timestamp": "8:48:40 AM",
+      "status_text": "info_outline",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "Clicked on Yes confirmation",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 123,
+      "table_number": 1,
+      "source_row_number": 124,
+      "timestamp": "8:48:40 AM",
+      "status_text": "check_circle",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "ConfirmationAlert",
+      "screenshots": [
+        "screenshots/step_0123_01.png"
+      ],
+      "screenshot_format_warnings": [
+        {
+          "screenshot": "screenshots/step_0123_01.png",
+          "declared_header": "data:image/gif;base64",
+          "detected_header": "data:image/png;base64"
+        }
+      ]
+    },
+    {
+      "step_number": 124,
+      "table_number": 1,
+      "source_row_number": 125,
+      "timestamp": "8:48:45 AM",
+      "status_text": "check_circle",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "Maintain RCL completed for MAWB: 85129540954",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 125,
+      "table_number": 1,
+      "source_row_number": 126,
+      "timestamp": "8:48:45 AM",
+      "status_text": "info_outline",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "Validating RCL status and reading RCL No",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 126,
+      "table_number": 1,
+      "source_row_number": 127,
+      "timestamp": "8:49:01 AM",
+      "status_text": "check_circle",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "ViewScreenShort",
+      "screenshots": [
+        "screenshots/step_0126_01.png"
+      ],
+      "screenshot_format_warnings": [
+        {
+          "screenshot": "screenshots/step_0126_01.png",
+          "declared_header": "data:image/gif;base64",
+          "detected_header": "data:image/png;base64"
+        }
+      ]
+    },
+    {
+      "step_number": 127,
+      "table_number": 1,
+      "source_row_number": 128,
+      "timestamp": "8:49:05 AM",
+      "status_text": "info_outline",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "Navigating to the Batch Job Monitoring Function screen.",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 128,
+      "table_number": 1,
+      "source_row_number": 129,
+      "timestamp": "8:49:21 AM",
+      "status_text": "info_outline",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "AAT.DONGGUANReceiptEmailJob has been stared!!",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 129,
+      "table_number": 1,
+      "source_row_number": 130,
+      "timestamp": "8:49:45 AM",
+      "status_text": "check_circle",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "BatchJobFunction",
+      "screenshots": [
+        "screenshots/step_0129_01.png"
+      ],
+      "screenshot_format_warnings": [
+        {
+          "screenshot": "screenshots/step_0129_01.png",
+          "declared_header": "data:image/gif;base64",
+          "detected_header": "data:image/png;base64"
+        }
+      ]
+    },
+    {
+      "step_number": 130,
+      "table_number": 1,
+      "source_row_number": 131,
+      "timestamp": "8:49:45 AM",
+      "status_text": "check_circle",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "Batch job triggered: AAT.DONGGUANReceiptEmailJob",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 131,
+      "table_number": 1,
+      "source_row_number": 132,
+      "timestamp": "8:49:45 AM",
+      "status_text": "info_outline",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "Validating outgoing message log after batch job",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 132,
+      "table_number": 1,
+      "source_row_number": 133,
+      "timestamp": "8:50:07 AM",
+      "status_text": "check_circle",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "OutgoingMessageLogDetails",
+      "screenshots": [
+        "screenshots/step_0132_01.png"
+      ],
+      "screenshot_format_warnings": [
+        {
+          "screenshot": "screenshots/step_0132_01.png",
+          "declared_header": "data:image/gif;base64",
+          "detected_header": "data:image/png;base64"
+        }
+      ]
+    },
+    {
+      "step_number": 133,
+      "table_number": 1,
+      "source_row_number": 134,
+      "timestamp": "8:50:07 AM",
+      "status_text": "info_outline",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "Calling retrieveRCL API for RCL No: 041226-029328m",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 134,
+      "table_number": 1,
+      "source_row_number": 135,
+      "timestamp": "8:50:07 AM",
+      "status_text": "info_outline",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "🔹 Initiating ERCL Retrieve API Request",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 135,
+      "table_number": 1,
+      "source_row_number": 136,
+      "timestamp": "8:50:07 AM",
+      "status_text": "info_outline",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "Endpoint: /aatinterfaces/api/cdp/aacargo/ERclRetrieve",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 136,
+      "table_number": 1,
+      "source_row_number": 137,
+      "timestamp": "8:50:07 AM",
+      "status_text": "info_outline",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "Request Payload: {\n  \"rclNum\": \"041226029328m\"\n}",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 137,
+      "table_number": 1,
+      "source_row_number": 138,
+      "timestamp": "8:50:07 AM",
+      "status_text": "info_outline",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "Request Headers: {X-Tenant-Id=AAT, X-Auth-User-Type=COSYS, X-Terminal-Id=T1, Content-Type=application/json, accept=application/json, X-Auth-User-Id=COSYS}",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 138,
+      "table_number": 1,
+      "source_row_number": 139,
+      "timestamp": "8:50:09 AM",
+      "status_text": "info_outline",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "Response Status: 200",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 139,
+      "table_number": 1,
+      "source_row_number": 140,
+      "timestamp": "8:50:09 AM",
+      "status_text": "info_outline",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "Response Headers: Access-Control-Allow-Origin=*\nAccess-Control-Allow-Credentials=true\nAccess-Control-Allow-Methods=POST, GET, PUT, OPTIONS, PUT\nAccess-Control-Allow-Max-Age=3600\nCache-Control=no-cache\nAccess-Control-Allow-Headers=Origin,X-Requested-With,Content-Type,Accept,Authorization,X-Tenant-Id,X-Time-Zone-Offset,X-Terminal-Id,X-Sector-Id,X-Auth-User-Id,X-Auth-User-Type,X-Locale,X-Request-Id,X-Screen-Id,X-App-Name,X-App-Version\nVary=origin,access-control-request-method,access-control-request-headers,accept-encoding\nContent-Encoding=gzip\nContent-Type=application/json\nTransfer-Encoding=chunked\nDate=Fri, 04 Dec 2026 03:20:09 GMT\nKeep-Alive=timeout=60\nConnection=keep-alive",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 140,
+      "table_number": 1,
+      "source_row_number": 141,
+      "timestamp": "8:50:09 AM",
+      "status_text": "info_outline",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "Response Body:\n{\n    \"docGenaratedTime\": \"2026-12-04T03:20:09\",\n    \"processResult\": 1,\n    \"rclInfo\": {\n        \"encodedPDF\": \"JVBERi0xLjUKJfbk/N8KMSAwIG9iago8PAovUGFnZU1vZGUgL1VzZU5vbmUKL05hbWVzIDIgMCBSCi9UeXBlIC9DYXRhbG9nCi9QYWdlcyAzIDAgUgo+PgplbmRvYmoKNCAwIG9iago8PAovQ3JlYXRpb25EYXRlIChEOjIwMjYxMjA0MDMyMDA4WikKPj4KZW5kb2JqCjIgMCBvYmoKPDwKL0Rlc3RzIDUgMCBSCj4+CmVuZG9iagozIDAgb2JqCjw8Ci9LaWRzIFs2IDAgUl0KL1R5cGUgL1BhZ2VzCi9Db3VudCAxCj4+CmVuZG9iago1IDAgb2JqCjw8Ci9OYW1lcyBbKF9fYm9va21hcmtfMSkgWzYgMCBSIC9YWVogbnVsbCA2MzQuNzUgMF0KIChfX2Jvb2ttYXJrXzE2KSBbNiAwIFIgL1hZWiBudWxsIDQ5Mi4zIDBdCiAoX19ib29rbWFya18xNykgWzYgMCBSIC9YWVogbnVsbCA0ODkuMyAwXQogKF9fYm9va21hcmtfMTgpIFs2IDAgUiAvWFlaIG51bGwgNDgzLjA1IDBdCiAoX19ib29rbWFya18xOSkgWzYgMCBSIC9YWVogbnVsbCA0ODQuMDUgMF0KKF9fYm9va21hcmtfMikgWzYgMCBSIC9YWVogbnVsbCA2MDYuMjUgMF0KIChfX2Jvb2ttYXJrXzIwKSBbNiAwIFIgL1hZWiBudWxsIDI5MC4xOSAwXQogKF9fYm9va21hcmtfMykgWzYgMCBSIC9YWVogbnVsbCA1OTAuNiAwXQogKF9fYm9va21hcmtfNCkgWzYgMCBSIC9YWVogbnVsbCA1NzUuNyAwXQogKF9fYm9va21hcmtfNSkgWzYgMCBSIC9YWVogbnVsbCA1NjAuOCAwXQooX19ib29rbWFya182KSBbNiAwIFIgL1hZWiBudWxsIDUzNCAwXQogKF9fYm9va21hcmtfNykgWzYgMCBSIC9YWVogbnVsbCA1MDcuMiAwXQpdCj4+CmVuZG9iago2IDAgb2JqCjw8Ci9Hcm91cCA8PAovUyAvVHJhbnNwYXJlbmN5Ci9UeXBlIC9Hcm91cAovQ1MgL0RldmljZVJHQgo+PgovQ29udGVudHMgNyAwIFIKL1R5cGUgL1BhZ2UKL1Jlc291cmNlcyA8PAovQ29sb3JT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\"\n    }\n}",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 141,
+      "table_number": 1,
+      "source_row_number": 142,
+      "timestamp": "8:50:09 AM",
+      "status_text": "check_circle",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "✅ BULK PreDeclaration API executed successfully",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 142,
+      "table_number": 1,
+      "source_row_number": 143,
+      "timestamp": "8:50:09 AM",
+      "status_text": "info_outline",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "Validating Status Code. Expected: 200, Actual: 200",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 143,
+      "table_number": 1,
+      "source_row_number": 144,
+      "timestamp": "8:50:09 AM",
+      "status_text": "check_circle",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "✅ Status Code Matched: 200",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 144,
+      "table_number": 1,
+      "source_row_number": 145,
+      "timestamp": "8:50:09 AM",
+      "status_text": "check_circle",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "retrieveRCL API validation successful",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 145,
+      "table_number": 1,
+      "source_row_number": 146,
+      "timestamp": "8:50:09 AM",
+      "status_text": "info_outline",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "PDF extracted at: D:\\AAT_Automation\\pdfReport\\RCL_Document_20261204_085009.pdf",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 146,
+      "table_number": 1,
+      "source_row_number": 147,
+      "timestamp": "8:50:10 AM",
+      "status_text": "info_outline",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "Extracted PDF Text: \n04DEC2026 11:20\r\nEBUPMCL 02/0603\r\n1 Of 1\r\n   mRCL (BULK) *85129540954*\r\nAWB No: 851-29540954\r\nDestination: SIN\r\nContent: PAINT\r\nBUP Indicator: N\r\nStaff ID: MABLTEAM\r\nRCL No: 041226-029328m\r\nRCL Date/Time: 04Dec26 11:17\r\nSPL:  \r\nRemarks:  \r\nSecurity Screening Option: RACSF/KC/On Airport Screening Facility\r\n- RACSF / KC / On Airport Screening  Facility Information -\r\nRACSF / KC / On Airport Screening Facility Code: RF0002\r\nRACSF / KC / On Airport Screening Facility Company \r\nName:\r\nSea-Air Logistics (Hong Kong) Limited\r\nRACSF / KC / On Airport Screening Facility Checking \r\nResult:\r\nPass\r\nSecured Transportation Method: Box Truck\r\nPieces Net Weight(kg) Tare Weight(kg) LSP/ULD No/Storage Loc\r\n10 20 0 DHL\r\nDimension(cm)/contour\r\n10X10X10(10)\r\nTotal Piece(s): 10\r\nTotal Net Weight (kg): 20\r\nTotal Volume (mc): 0.01\r\nTotal Volumetric \r\nWeight:\r\n1.67\r\n-mRCL Information-\r\nPre-declaration Type: Bulk Pre-declaration No : RA12345-20261204-6652\r\nAgent Name/Code: 78978999/XXX LOGISTICS LIMITED Pre-declaration Date/Time: 04Dec26 11:15\r\nRA Code             :         \r\n(Issuing Carrier)\r\n RA Name :  \r\nTruck No:  \r\nSecurity Checked:  \r\nPre-declaration Date/Time:",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 147,
+      "table_number": 1,
+      "source_row_number": 148,
+      "timestamp": "8:50:10 AM",
+      "status_text": "check_circle",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "PDF content validation successful",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 148,
+      "table_number": 1,
+      "source_row_number": 149,
+      "timestamp": "8:50:10 AM",
+      "status_text": "info_outline",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "Completing Receive Doc flow",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 149,
+      "table_number": 1,
+      "source_row_number": 150,
+      "timestamp": "8:50:38 AM",
+      "status_text": "info_outline",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "Clicked on Yes confirmation",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 150,
+      "table_number": 1,
+      "source_row_number": 151,
+      "timestamp": "8:50:38 AM",
+      "status_text": "check_circle",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "ConfirmationAlert",
+      "screenshots": [
+        "screenshots/step_0150_01.png"
+      ],
+      "screenshot_format_warnings": [
+        {
+          "screenshot": "screenshots/step_0150_01.png",
+          "declared_header": "data:image/gif;base64",
+          "detected_header": "data:image/png;base64"
+        }
+      ]
+    },
+    {
+      "step_number": 151,
+      "table_number": 1,
+      "source_row_number": 152,
+      "timestamp": "8:50:40 AM",
+      "status_text": "info_outline",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "Clicked on Yes confirmation",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 152,
+      "table_number": 1,
+      "source_row_number": 153,
+      "timestamp": "8:50:40 AM",
+      "status_text": "check_circle",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "ConfirmationAlert",
+      "screenshots": [
+        "screenshots/step_0152_01.png"
+      ],
+      "screenshot_format_warnings": [
+        {
+          "screenshot": "screenshots/step_0152_01.png",
+          "declared_header": "data:image/gif;base64",
+          "detected_header": "data:image/png;base64"
+        }
+      ]
+    },
+    {
+      "step_number": 153,
+      "table_number": 1,
+      "source_row_number": 154,
+      "timestamp": "8:50:51 AM",
+      "status_text": "check_circle",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "ViewScreenShort",
+      "screenshots": [
+        "screenshots/step_0153_01.png"
+      ],
+      "screenshot_format_warnings": [
+        {
+          "screenshot": "screenshots/step_0153_01.png",
+          "declared_header": "data:image/gif;base64",
+          "detected_header": "data:image/png;base64"
+        }
+      ]
+    },
+    {
+      "step_number": 154,
+      "table_number": 1,
+      "source_row_number": 155,
+      "timestamp": "8:50:51 AM",
+      "status_text": "check_circle",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "Receive Doc saved",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 155,
+      "table_number": 1,
+      "source_row_number": 156,
+      "timestamp": "8:50:51 AM",
+      "status_text": "info_outline",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "Completing Export Doc flow",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 156,
+      "table_number": 1,
+      "source_row_number": 157,
+      "timestamp": "8:51:45 AM",
+      "status_text": "info_outline",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "Clicked on Yes confirmation",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 157,
+      "table_number": 1,
+      "source_row_number": 158,
+      "timestamp": "8:51:45 AM",
+      "status_text": "check_circle",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "ConfirmationAlert",
+      "screenshots": [
+        "screenshots/step_0157_01.png"
+      ],
+      "screenshot_format_warnings": [
+        {
+          "screenshot": "screenshots/step_0157_01.png",
+          "declared_header": "data:image/gif;base64",
+          "detected_header": "data:image/png;base64"
+        }
+      ]
+    },
+    {
+      "step_number": 158,
+      "table_number": 1,
+      "source_row_number": 159,
+      "timestamp": "8:51:55 AM",
+      "status_text": "info_outline",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "Clicked on Yes confirmation",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 159,
+      "table_number": 1,
+      "source_row_number": 160,
+      "timestamp": "8:51:55 AM",
+      "status_text": "check_circle",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "ConfirmationAlert",
+      "screenshots": [
+        "screenshots/step_0159_01.png"
+      ],
+      "screenshot_format_warnings": [
+        {
+          "screenshot": "screenshots/step_0159_01.png",
+          "declared_header": "data:image/gif;base64",
+          "detected_header": "data:image/png;base64"
+        }
+      ]
+    },
+    {
+      "step_number": 160,
+      "table_number": 1,
+      "source_row_number": 161,
+      "timestamp": "8:52:07 AM",
+      "status_text": "check_circle",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "ViewScreenShort",
+      "screenshots": [
+        "screenshots/step_0160_01.png"
+      ],
+      "screenshot_format_warnings": [
+        {
+          "screenshot": "screenshots/step_0160_01.png",
+          "declared_header": "data:image/gif;base64",
+          "detected_header": "data:image/png;base64"
+        }
+      ]
+    },
+    {
+      "step_number": 161,
+      "table_number": 1,
+      "source_row_number": 162,
+      "timestamp": "8:52:07 AM",
+      "status_text": "check_circle",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "Export Doc completed",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 162,
+      "table_number": 1,
+      "source_row_number": 163,
+      "timestamp": "8:52:07 AM",
+      "status_text": "info_outline",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "Completing FWB flow",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 163,
+      "table_number": 1,
+      "source_row_number": 164,
+      "timestamp": "8:52:40 AM",
+      "status_text": "info_outline",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "Clicked on Yes confirmation",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 164,
+      "table_number": 1,
+      "source_row_number": 165,
+      "timestamp": "8:52:40 AM",
+      "status_text": "check_circle",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "ConfirmationAlert",
+      "screenshots": [
+        "screenshots/step_0164_01.png"
+      ],
+      "screenshot_format_warnings": [
+        {
+          "screenshot": "screenshots/step_0164_01.png",
+          "declared_header": "data:image/gif;base64",
+          "detected_header": "data:image/png;base64"
+        }
+      ]
+    },
+    {
+      "step_number": 165,
+      "table_number": 1,
+      "source_row_number": 166,
+      "timestamp": "8:52:43 AM",
+      "status_text": "info_outline",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "Clicked on Yes confirmation",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 166,
+      "table_number": 1,
+      "source_row_number": 167,
+      "timestamp": "8:52:44 AM",
+      "status_text": "check_circle",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "ConfirmationAlert",
+      "screenshots": [
+        "screenshots/step_0166_01.png"
+      ],
+      "screenshot_format_warnings": [
+        {
+          "screenshot": "screenshots/step_0166_01.png",
+          "declared_header": "data:image/gif;base64",
+          "detected_header": "data:image/png;base64"
+        }
+      ]
+    },
+    {
+      "step_number": 167,
+      "table_number": 1,
+      "source_row_number": 168,
+      "timestamp": "8:52:54 AM",
+      "status_text": "check_circle",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "ViewScreenShort",
+      "screenshots": [
+        "screenshots/step_0167_01.png"
+      ],
+      "screenshot_format_warnings": [
+        {
+          "screenshot": "screenshots/step_0167_01.png",
+          "declared_header": "data:image/gif;base64",
+          "detected_header": "data:image/png;base64"
+        }
+      ]
+    },
+    {
+      "step_number": 168,
+      "table_number": 1,
+      "source_row_number": 169,
+      "timestamp": "8:52:54 AM",
+      "status_text": "check_circle",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "FWB saved",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 169,
+      "table_number": 1,
+      "source_row_number": 170,
+      "timestamp": "8:52:54 AM",
+      "status_text": "info_outline",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "Completing Maintain Premanifest flow",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 170,
+      "table_number": 1,
+      "source_row_number": 171,
+      "timestamp": "8:53:23 AM",
+      "status_text": "info_outline",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "Clicked on Yes confirmation",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 171,
+      "table_number": 1,
+      "source_row_number": 172,
+      "timestamp": "8:53:23 AM",
+      "status_text": "check_circle",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "ConfirmationAlert",
+      "screenshots": [
+        "screenshots/step_0171_01.png"
+      ],
+      "screenshot_format_warnings": [
+        {
+          "screenshot": "screenshots/step_0171_01.png",
+          "declared_header": "data:image/gif;base64",
+          "detected_header": "data:image/png;base64"
+        }
+      ]
+    },
+    {
+      "step_number": 172,
+      "table_number": 1,
+      "source_row_number": 173,
+      "timestamp": "8:53:26 AM",
+      "status_text": "info_outline",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "Clicked on Yes confirmation",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 173,
+      "table_number": 1,
+      "source_row_number": 174,
+      "timestamp": "8:53:26 AM",
+      "status_text": "check_circle",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "ConfirmationAlert",
+      "screenshots": [
+        "screenshots/step_0173_01.png"
+      ],
+      "screenshot_format_warnings": [
+        {
+          "screenshot": "screenshots/step_0173_01.png",
+          "declared_header": "data:image/gif;base64",
+          "detected_header": "data:image/png;base64"
+        }
+      ]
+    },
+    {
+      "step_number": 174,
+      "table_number": 1,
+      "source_row_number": 175,
+      "timestamp": "8:53:39 AM",
+      "status_text": "info_outline",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "Clicked on Yes confirmation",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 175,
+      "table_number": 1,
+      "source_row_number": 176,
+      "timestamp": "8:53:40 AM",
+      "status_text": "check_circle",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "ConfirmationAlert",
+      "screenshots": [
+        "screenshots/step_0175_01.png"
+      ],
+      "screenshot_format_warnings": [
+        {
+          "screenshot": "screenshots/step_0175_01.png",
+          "declared_header": "data:image/gif;base64",
+          "detected_header": "data:image/png;base64"
+        }
+      ]
+    },
+    {
+      "step_number": 176,
+      "table_number": 1,
+      "source_row_number": 177,
+      "timestamp": "8:53:50 AM",
+      "status_text": "info_outline",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "Clicked on Yes confirmation",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 177,
+      "table_number": 1,
+      "source_row_number": 178,
+      "timestamp": "8:53:50 AM",
+      "status_text": "check_circle",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "ConfirmationAlert",
+      "screenshots": [
+        "screenshots/step_0177_01.png"
+      ],
+      "screenshot_format_warnings": [
+        {
+          "screenshot": "screenshots/step_0177_01.png",
+          "declared_header": "data:image/gif;base64",
+          "detected_header": "data:image/png;base64"
+        }
+      ]
+    },
+    {
+      "step_number": 178,
+      "table_number": 1,
+      "source_row_number": 179,
+      "timestamp": "8:54:00 AM",
+      "status_text": "check_circle",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "Maintain Premanifest completed",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 179,
+      "table_number": 1,
+      "source_row_number": 180,
+      "timestamp": "8:54:00 AM",
+      "status_text": "info_outline",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "Generated Uld Number:PMC13062HX",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 180,
+      "table_number": 1,
+      "source_row_number": 181,
+      "timestamp": "8:54:00 AM",
+      "status_text": "info_outline",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "Capturing IN movement ULD: PMC13062HX",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 181,
+      "table_number": 1,
+      "source_row_number": 182,
+      "timestamp": "8:55:03 AM",
+      "status_text": "check_circle",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "ViewScreenShort",
+      "screenshots": [
+        "screenshots/step_0181_01.png"
+      ],
+      "screenshot_format_warnings": [
+        {
+          "screenshot": "screenshots/step_0181_01.png",
+          "declared_header": "data:image/gif;base64",
+          "detected_header": "data:image/png;base64"
+        }
+      ]
+    },
+    {
+      "step_number": 182,
+      "table_number": 1,
+      "source_row_number": 183,
+      "timestamp": "8:55:03 AM",
+      "status_text": "check_circle",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "IN ULD captured",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 183,
+      "table_number": 1,
+      "source_row_number": 184,
+      "timestamp": "8:55:03 AM",
+      "status_text": "info_outline",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "Assigning ULD to flight: PMC13062HX",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 184,
+      "table_number": 1,
+      "source_row_number": 185,
+      "timestamp": "8:55:42 AM",
+      "status_text": "check_circle",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "ViewScreenShort",
+      "screenshots": [
+        "screenshots/step_0184_01.png"
+      ],
+      "screenshot_format_warnings": [
+        {
+          "screenshot": "screenshots/step_0184_01.png",
+          "declared_header": "data:image/gif;base64",
+          "detected_header": "data:image/png;base64"
+        }
+      ]
+    },
+    {
+      "step_number": 185,
+      "table_number": 1,
+      "source_row_number": 186,
+      "timestamp": "8:56:04 AM",
+      "status_text": "check_circle",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "ULD assigned and tag printed",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 186,
+      "table_number": 1,
+      "source_row_number": 187,
+      "timestamp": "8:56:04 AM",
+      "status_text": "info_outline",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "Completing Load Shipment flow",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 187,
+      "table_number": 1,
+      "source_row_number": 188,
+      "timestamp": "8:58:00 AM",
+      "status_text": "check_circle",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "Shipment loaded",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 188,
+      "table_number": 1,
+      "source_row_number": 189,
+      "timestamp": "8:58:00 AM",
+      "status_text": "info_outline",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "Completing ULD Build Up Status flow",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 189,
+      "table_number": 1,
+      "source_row_number": 190,
+      "timestamp": "8:58:26 AM",
+      "status_text": "info_outline",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "Clicked on Yes confirmation",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 190,
+      "table_number": 1,
+      "source_row_number": 191,
+      "timestamp": "8:58:26 AM",
+      "status_text": "check_circle",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "ConfirmationAlert",
+      "screenshots": [
+        "screenshots/step_0190_01.png"
+      ],
+      "screenshot_format_warnings": [
+        {
+          "screenshot": "screenshots/step_0190_01.png",
+          "declared_header": "data:image/gif;base64",
+          "detected_header": "data:image/png;base64"
+        }
+      ]
+    },
+    {
+      "step_number": 191,
+      "table_number": 1,
+      "source_row_number": 192,
+      "timestamp": "8:58:31 AM",
+      "status_text": "check_circle",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "ULD Build Up completed",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 192,
+      "table_number": 1,
+      "source_row_number": 193,
+      "timestamp": "8:58:31 AM",
+      "status_text": "info_outline",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "Completing eFBL flow",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 193,
+      "table_number": 1,
+      "source_row_number": 194,
+      "timestamp": "8:59:03 AM",
+      "status_text": "info_outline",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "Clicked on Yes confirmation",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 194,
+      "table_number": 1,
+      "source_row_number": 195,
+      "timestamp": "8:59:03 AM",
+      "status_text": "check_circle",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "ConfirmationAlert",
+      "screenshots": [
+        "screenshots/step_0194_01.png"
+      ],
+      "screenshot_format_warnings": [
+        {
+          "screenshot": "screenshots/step_0194_01.png",
+          "declared_header": "data:image/gif;base64",
+          "detected_header": "data:image/png;base64"
+        }
+      ]
+    },
+    {
+      "step_number": 195,
+      "table_number": 1,
+      "source_row_number": 196,
+      "timestamp": "8:59:06 AM",
+      "status_text": "info_outline",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "Clicked on Yes confirmation",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 196,
+      "table_number": 1,
+      "source_row_number": 197,
+      "timestamp": "8:59:06 AM",
+      "status_text": "check_circle",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "ConfirmationAlert",
+      "screenshots": [
+        "screenshots/step_0196_01.png"
+      ],
+      "screenshot_format_warnings": [
+        {
+          "screenshot": "screenshots/step_0196_01.png",
+          "declared_header": "data:image/gif;base64",
+          "detected_header": "data:image/png;base64"
+        }
+      ]
+    },
+    {
+      "step_number": 197,
+      "table_number": 1,
+      "source_row_number": 198,
+      "timestamp": "8:59:08 AM",
+      "status_text": "info_outline",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "Clicked on Yes confirmation",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 198,
+      "table_number": 1,
+      "source_row_number": 199,
+      "timestamp": "8:59:09 AM",
+      "status_text": "check_circle",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "ConfirmationAlert",
+      "screenshots": [
+        "screenshots/step_0198_01.png"
+      ],
+      "screenshot_format_warnings": [
+        {
+          "screenshot": "screenshots/step_0198_01.png",
+          "declared_header": "data:image/gif;base64",
+          "detected_header": "data:image/png;base64"
+        }
+      ]
+    },
+    {
+      "step_number": 199,
+      "table_number": 1,
+      "source_row_number": 200,
+      "timestamp": "8:59:19 AM",
+      "status_text": "info_outline",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "Clicked on Yes confirmation",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 200,
+      "table_number": 1,
+      "source_row_number": 201,
+      "timestamp": "8:59:19 AM",
+      "status_text": "check_circle",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "ConfirmationAlert",
+      "screenshots": [
+        "screenshots/step_0200_01.png"
+      ],
+      "screenshot_format_warnings": [
+        {
+          "screenshot": "screenshots/step_0200_01.png",
+          "declared_header": "data:image/gif;base64",
+          "detected_header": "data:image/png;base64"
+        }
+      ]
+    },
+    {
+      "step_number": 201,
+      "table_number": 1,
+      "source_row_number": 202,
+      "timestamp": "8:59:29 AM",
+      "status_text": "info_outline",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "Clicked on Yes confirmation",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 202,
+      "table_number": 1,
+      "source_row_number": 203,
+      "timestamp": "8:59:29 AM",
+      "status_text": "check_circle",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "ConfirmationAlert",
+      "screenshots": [
+        "screenshots/step_0202_01.png"
+      ],
+      "screenshot_format_warnings": [
+        {
+          "screenshot": "screenshots/step_0202_01.png",
+          "declared_header": "data:image/gif;base64",
+          "detected_header": "data:image/png;base64"
+        }
+      ]
+    },
+    {
+      "step_number": 203,
+      "table_number": 1,
+      "source_row_number": 204,
+      "timestamp": "9:00:01 AM",
+      "status_text": "info_outline",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "Clicked on Yes confirmation",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 204,
+      "table_number": 1,
+      "source_row_number": 205,
+      "timestamp": "9:00:02 AM",
+      "status_text": "check_circle",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "ConfirmationAlert",
+      "screenshots": [
+        "screenshots/step_0204_01.png"
+      ],
+      "screenshot_format_warnings": [
+        {
+          "screenshot": "screenshots/step_0204_01.png",
+          "declared_header": "data:image/gif;base64",
+          "detected_header": "data:image/png;base64"
+        }
+      ]
+    },
+    {
+      "step_number": 205,
+      "table_number": 1,
+      "source_row_number": 206,
+      "timestamp": "9:00:12 AM",
+      "status_text": "info_outline",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "Clicked on Yes confirmation",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 206,
+      "table_number": 1,
+      "source_row_number": 207,
+      "timestamp": "9:00:12 AM",
+      "status_text": "check_circle",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "ConfirmationAlert",
+      "screenshots": [
+        "screenshots/step_0206_01.png"
+      ],
+      "screenshot_format_warnings": [
+        {
+          "screenshot": "screenshots/step_0206_01.png",
+          "declared_header": "data:image/gif;base64",
+          "detected_header": "data:image/png;base64"
+        }
+      ]
+    },
+    {
+      "step_number": 207,
+      "table_number": 1,
+      "source_row_number": 208,
+      "timestamp": "9:00:22 AM",
+      "status_text": "info_outline",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "Clicked on Yes confirmation",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 208,
+      "table_number": 1,
+      "source_row_number": 209,
+      "timestamp": "9:00:22 AM",
+      "status_text": "check_circle",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "ConfirmationAlert",
+      "screenshots": [
+        "screenshots/step_0208_01.png"
+      ],
+      "screenshot_format_warnings": [
+        {
+          "screenshot": "screenshots/step_0208_01.png",
+          "declared_header": "data:image/gif;base64",
+          "detected_header": "data:image/png;base64"
+        }
+      ]
+    },
+    {
+      "step_number": 209,
+      "table_number": 1,
+      "source_row_number": 210,
+      "timestamp": "9:00:34 AM",
+      "status_text": "info_outline",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "Clicked on Yes confirmation",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 210,
+      "table_number": 1,
+      "source_row_number": 211,
+      "timestamp": "9:00:34 AM",
+      "status_text": "check_circle",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "ConfirmationAlert",
+      "screenshots": [
+        "screenshots/step_0210_01.png"
+      ],
+      "screenshot_format_warnings": [
+        {
+          "screenshot": "screenshots/step_0210_01.png",
+          "declared_header": "data:image/gif;base64",
+          "detected_header": "data:image/png;base64"
+        }
+      ]
+    },
+    {
+      "step_number": 211,
+      "table_number": 1,
+      "source_row_number": 212,
+      "timestamp": "9:00:44 AM",
+      "status_text": "info_outline",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "Clicked on Yes confirmation",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 212,
+      "table_number": 1,
+      "source_row_number": 213,
+      "timestamp": "9:00:44 AM",
+      "status_text": "check_circle",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "ConfirmationAlert",
+      "screenshots": [
+        "screenshots/step_0212_01.png"
+      ],
+      "screenshot_format_warnings": [
+        {
+          "screenshot": "screenshots/step_0212_01.png",
+          "declared_header": "data:image/gif;base64",
+          "detected_header": "data:image/png;base64"
+        }
+      ]
+    },
+    {
+      "step_number": 213,
+      "table_number": 1,
+      "source_row_number": 214,
+      "timestamp": "9:00:55 AM",
+      "status_text": "check_circle",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "eFBL BU complete and manifest created",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 214,
+      "table_number": 1,
+      "source_row_number": 215,
+      "timestamp": "9:00:55 AM",
+      "status_text": "info_outline",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "Completing Export Ramp Release flow",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 215,
+      "table_number": 1,
+      "source_row_number": 216,
+      "timestamp": "9:01:09 AM",
+      "status_text": "info_outline",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "Clicked on Yes confirmation",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 216,
+      "table_number": 1,
+      "source_row_number": 217,
+      "timestamp": "9:01:09 AM",
+      "status_text": "check_circle",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "ConfirmationAlert",
+      "screenshots": [
+        "screenshots/step_0216_01.png"
+      ],
+      "screenshot_format_warnings": [
+        {
+          "screenshot": "screenshots/step_0216_01.png",
+          "declared_header": "data:image/gif;base64",
+          "detected_header": "data:image/png;base64"
+        }
+      ]
+    },
+    {
+      "step_number": 217,
+      "table_number": 1,
+      "source_row_number": 218,
+      "timestamp": "9:01:39 AM",
+      "status_text": "check_circle",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "ViewScreenShort",
+      "screenshots": [
+        "screenshots/step_0217_01.png"
+      ],
+      "screenshot_format_warnings": [
+        {
+          "screenshot": "screenshots/step_0217_01.png",
+          "declared_header": "data:image/gif;base64",
+          "detected_header": "data:image/png;base64"
+        }
+      ]
+    },
+    {
+      "step_number": 218,
+      "table_number": 1,
+      "source_row_number": 219,
+      "timestamp": "9:01:39 AM",
+      "status_text": "check_circle",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "Export Ramp Release completed",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 219,
+      "table_number": 1,
+      "source_row_number": 220,
+      "timestamp": "9:01:39 AM",
+      "status_text": "info_outline",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "Completing Update DLS flow",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 220,
+      "table_number": 1,
+      "source_row_number": 221,
+      "timestamp": "9:02:07 AM",
+      "status_text": "check_circle",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "DLS finalized",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 221,
+      "table_number": 1,
+      "source_row_number": 222,
+      "timestamp": "9:02:07 AM",
+      "status_text": "info_outline",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "Completing Flight Complete flow",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 222,
+      "table_number": 1,
+      "source_row_number": 223,
+      "timestamp": "9:02:19 AM",
+      "status_text": "info_outline",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "Clicked on Yes confirmation",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 223,
+      "table_number": 1,
+      "source_row_number": 224,
+      "timestamp": "9:02:19 AM",
+      "status_text": "check_circle",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "ConfirmationAlert",
+      "screenshots": [
+        "screenshots/step_0223_01.png"
+      ],
+      "screenshot_format_warnings": [
+        {
+          "screenshot": "screenshots/step_0223_01.png",
+          "declared_header": "data:image/gif;base64",
+          "detected_header": "data:image/png;base64"
+        }
+      ]
+    },
+    {
+      "step_number": 224,
+      "table_number": 1,
+      "source_row_number": 225,
+      "timestamp": "9:02:32 AM",
+      "status_text": "check_circle",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "Flight completed successfully",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 225,
+      "table_number": 1,
+      "source_row_number": 226,
+      "timestamp": "9:02:32 AM",
+      "status_text": "check_circle",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "Test passed successfully",
+      "screenshots": [],
+      "screenshot_format_warnings": []
+    },
+    {
+      "step_number": 226,
+      "table_number": 1,
+      "source_row_number": 227,
+      "timestamp": "9:02:32 AM",
+      "status_text": "check_circle",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "test passed hurrey !!",
+      "screenshots": [
+        "screenshots/step_0226_01.png"
+      ],
+      "screenshot_format_warnings": [
+        {
+          "screenshot": "screenshots/step_0226_01.png",
+          "declared_header": "data:image/gif;base64",
+          "detected_header": "data:image/png;base64"
+        }
+      ]
+    },
+    {
+      "step_number": 227,
+      "table_number": 1,
+      "source_row_number": 228,
+      "timestamp": "9:02:32 AM",
+      "status_text": "check_circle",
+      "status_icon_classes": [
+        [
+          "material-icons"
+        ]
+      ],
+      "details": "Test passed successfully",
+      "screenshots": [
+        "screenshots/step_0227_01.png"
+      ],
+      "screenshot_format_warnings": [
+        {
+          "screenshot": "screenshots/step_0227_01.png",
+          "declared_header": "data:image/gif;base64",
+          "detected_header": "data:image/png;base64"
+        }
+      ]
+    }
+  ]
+}
